@@ -1,0 +1,20 @@
+# Build
+build/
+*.apk
+*.idsig
+*.class
+
+# Assinatura: NUNCA versionar keystore nem senha
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# Ambiente local
+.android/
+.gradle/
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+logo-preview.png

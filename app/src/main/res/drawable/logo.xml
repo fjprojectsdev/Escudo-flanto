@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo vetorial do repositorio publico: escudo com F, gradiente ciano-magenta.
+     O APK oficial usa PNG gerado por tools/make_icon.py; este vetor garante
+     que um clone limpo compile sem arquivos binarios. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M54,6 L88,16 V48 C88,72 74,90 54,102 C34,90 20,72 20,48 V16 Z"
+        android:fillColor="#12082E" android:strokeWidth="5"
+        android:strokeColor="#8B5CF6"/>
+    <path android:pathData="M42,32 h26 v8 H51 v9 h14 v8 H51 v20 h-9 Z"
+        android:fillColor="#22D3EE"/>
+</vector>
